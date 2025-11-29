@@ -1,19 +1,19 @@
 ----------------------------------------------------------------
-Fri Nov 28 15:44:29 CST 2025:
+Fri Nov 28 16:32:16 CST 2025:
 正在使用类加载程序 jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c 引导数据库
-目录 D:\Code\student-sys\student_management_db 中的 Derby 版本 The Apache Software Foundation - Apache Derby - 10.17.1.0 - (1913217) 实例 a816c00e-019a-c96b-b0e9-00000e5caa68
-已从 file:/D:/Develop/software/db-derby-10.17.1.0-bin/lib/derby.jar 加载
+目录 C:\Users\Administrator\Desktop\student-sys\student_management_db4 中的 Derby 版本 The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579) 实例 a816c00e-019a-c997-6e9d-00000f5ef368
+已从 file:/G:/aut/java/db-derby-10.14.2.0-bin/lib/derby.jar 加载
 java.vendor=Microsoft
-java.runtime.version=21.0.7+6-LTS
-user.dir=D:\Code\student-sys
+java.runtime.version=21.0.9+10-LTS
+user.dir=C:\Users\Administrator\Desktop\student-sys
 os.name=Windows 11
 os.arch=amd64
 os.version=10.0
 derby.system.home=null
 数据库类加载程序已启动 - derby.database.classpath=''
 ----------------------------------------------------------------
-Fri Nov 28 15:44:29 CST 2025：正在关闭 Derby 引擎
+Fri Nov 28 16:32:17 CST 2025：正在关闭 Derby 引擎
 ----------------------------------------------------------------
-Fri Nov 28 15:44:29 CST 2025:
-正在使用类加载程序 jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c 关闭数据库目录 D:\Code\student-sys\student_management_db 上的实例 a816c00e-019a-c96b-b0e9-00000e5caa68
+Fri Nov 28 16:32:17 CST 2025:
+正在使用类加载程序 jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c 关闭数据库目录 C:\Users\Administrator\Desktop\student-sys\student_management_db4 上的实例 a816c00e-019a-c997-6e9d-00000f5ef368
 ----------------------------------------------------------------
